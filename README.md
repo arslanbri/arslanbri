@@ -61,6 +61,7 @@ I build digital solutions for businesses and creators: **websites, CRM processes
 | Project | Description | Stack |
 |---|---|---|
 | 🎬 [**movieapp**](https://github.com/arslanbri/movieapp) | Native iOS movie app with TMDB API, search, favorites and detail views | Swift · SwiftUI · SwiftData |
+| 🍽️ [**RestaurantApp**](https://github.com/arslanbri/RestaurantApp) | Android restaurant app with menu search, nutrition chart and Room-based cart | Kotlin · Android · Room |
 | 🎃 [**Halloween**](https://github.com/arslanbri/Halloween) | Small Halloween game | Unity · C# |
 | 🕹️ [**Unity-2D-Platformer**](https://github.com/arslanbri/Unity-2D-Platformer-Game-Project) | 2D platformer with checkpoints, highscores and save system | Unity · C# |
 
