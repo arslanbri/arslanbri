@@ -14,6 +14,7 @@
 
 I build digital solutions for businesses and creators: **websites, CRM processes, AI-assisted communication and social media strategy**. I combine technical implementation with clear content and design. A good project doesn't start with the question *which technology?* but with *which problem are we solving?*
 
+- 🏎️ Currently: **Working Student · Cloud Managed Client Windows** at Porsche AG
 - 🎓 **Mobile Media, B.Sc.** at Hochschule der Medien Stuttgart
 - 💼 **5+ years** of experience in Software Engineering & Data, since 2021
 - 📍 Stuttgart, Germany · 🗣️ German · Turkish · English (C1)
