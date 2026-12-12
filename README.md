@@ -64,8 +64,8 @@ I build digital solutions for businesses and creators: **websites, CRM processes
 | 🎬 [**movieapp**](https://github.com/arslanbri/movieapp) | Native iOS movie app with TMDB API, search, favorites and detail views | Swift · SwiftUI · SwiftData |
 | ⚡ [**PokeCollection**](https://github.com/arslanbri/PokeCollection) | Pokedeck SwiftUI app with PokéAPI and SwiftData favorites, plus a NumberGuess CLI game | Swift · SwiftUI · SwiftData |
 | 🍽️ [**RestaurantApp**](https://github.com/arslanbri/RestaurantApp) | Android restaurant app with menu search, nutrition chart and Room-based cart | Kotlin · Android · Room |
-| 🎃 [**Halloween**](https://github.com/arslanbri/Halloween) | Small Halloween game | Unity · C# |
-| 🕹️ [**Unity-2D-Platformer**](https://github.com/arslanbri/Unity-2D-Platformer-Game-Project) | 2D platformer with checkpoints, highscores and save system | Unity · C# |
+| 🎃 [**Halloween**](https://github.com/arslanbri/Halloween) | Halloween-themed 2D game with a random object spawner | Unity 6 · C# |
+| 🕹️ [**Unity-2D-Platformer**](https://github.com/arslanbri/Unity-2D-Platformer-Game-Project) | 2D platformer with 4 levels, enemies, checkpoints, highscores and JSON save system (team project) | Unity · C# |
 
 > Some client projects are under NDA and can't be shown publicly. More on [arslanbiran.com](https://www.arslanbiran.com).
 
