@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://www.arslanbiran.com"><img src="https://img.shields.io/badge/Website-arslanbiran.com-681647?style=for-the-badge&labelColor=0e080c" alt="Website"></a>
   <a href="https://www.linkedin.com/in/biranarslan"><img src="https://img.shields.io/badge/LinkedIn-biranarslan-b04a86?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0e080c" alt="LinkedIn"></a>
-  <a href="mailto:arslanbiran@yahoo.com"><img src="https://img.shields.io/badge/E--Mail-Contact-8e2a63?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0e080c" alt="E-Mail"></a>
+  <a href="mailto:arslanbiran@yahoo.com"><img src="https://img.shields.io/badge/E--Mail-Contact-8e2a63?style=for-the-badge&logo=minutemailer&logoColor=white&labelColor=0e080c" alt="E-Mail"></a>
 </p>
 
 ## Hi, I'm Biran 👋
